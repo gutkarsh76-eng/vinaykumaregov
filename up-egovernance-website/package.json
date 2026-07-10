@@ -1,0 +1,20 @@
+{
+  "name": "up-egovernance-portal",
+  "version": "1.0.0",
+  "description": "Official e-Governance Portal for Uttar Pradesh - Modern citizen services platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000 || python3 -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o",
+    "dev": "npx live-server --port=8000"
+  },
+  "keywords": [
+    "egovernance",
+    "uttar-pradesh",
+    "government",
+    "citizen-services",
+    "digital-india"
+  ],
+  "author": "Government of Uttar Pradesh",
+  "license": "Public Domain"
+}

@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official e-Governance Portal of Uttar Pradesh - Access government services online">
+    <meta name="keywords" content="UP e-governance, Uttar Pradesh, government services, online services">
+    <title>UP e-Governance Portal | Government of Uttar Pradesh</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-bar-content">
+                    <div class="contact-info">
+                        <span><i class="fas fa-phone"></i> Helpline: 1800-XXX-XXXX</span>
+                        <span><i class="fas fa-envelope"></i> support@upegov.in</span>
+                    </div>
+                    <div class="language-selector">
+                        <select id="languageSelect">
+                            <option value="en">English</option>
+                            <option value="hi">हिंदी</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <img src="assets/up-logo.svg" alt="UP Government Logo" class="logo-img">
+                        <div class="logo-text">
+                            <h1>UP e-Governance</h1>
+                            <p>उत्तर प्रदेश सरकार</p>
+                        </div>
+                    </div>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="active">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#departments">Departments</a></li>
+                        <li><a href="#schemes">Schemes</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    
+                    <div class="nav-actions">
+                        <button class="btn btn-outline" onclick="openLoginModal()">
+                            <i class="fas fa-user"></i> Login
+                        </button>
+                        <button class="mobile-toggle" id="mobileToggle">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Digital Uttar Pradesh</h2>
+                <p class="hero-subtitle">Empowering Citizens Through Technology</p>
+                <p class="hero-description">Access government services anytime, anywhere with our integrated e-governance platform</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg" onclick="scrollToSection('services')">
+                        Explore Services <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary btn-lg" onclick="openLoginModal()">
+                        Citizen Login <i class="fas fa-sign-in-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Access Services -->
+    <section class="quick-services">
+        <div class="container">
+            <div class="quick-services-grid">
+                <div class="quick-service-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3>Birth Certificate</h3>
+                    <p>Apply online</p>
+                </div>
+                <div class="quick-service-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-file-invoice"></i>
+                    </div>
+                    <h3>Property Tax</h3>
+                    <p>Pay online</p>
+                </div>
+                <div class="quick-service-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Driving License</h3>
+                    <p>Apply/Renew</p>
+                </div>
+                <div class="quick-service-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Ration Card</h3>
+                    <p>New/Update</p>
+                </div>
+                <div class="quick-service-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Scholarships</h3>
+                    <p>Apply now</p>
+                </div>
+                <div class="quick-service-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Electricity Bill</h3>
+                    <p>Pay online</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Services</h2>
+                <p>Access essential government services from the comfort of your home</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Certificates</h3>
+                    <p>Birth, Death, Income, Domicile, and other certificates</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Birth Certificate</li>
+                        <li><i class="fas fa-check"></i> Death Certificate</li>
+                        <li><i class="fas fa-check"></i> Income Certificate</li>
+                        <li><i class="fas fa-check"></i> Domicile Certificate</li>
+                    </ul>
+                    <button class="btn btn-text">Apply Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <h3>Bill Payments</h3>
+                    <p>Pay utility bills and taxes online securely</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Property Tax</li>
+                        <li><i class="fas fa-check"></i> Water Bill</li>
+                        <li><i class="fas fa-check"></i> Electricity Bill</li>
+                        <li><i class="fas fa-check"></i> Trade License</li>
+                    </ul>
+                    <button class="btn btn-text">Pay Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Business Services</h3>
+                    <p>Register and manage business operations</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Trade License</li>
+                        <li><i class="fas fa-check"></i> Shop Registration</li>
+                        <li><i class="fas fa-check"></i> Food License</li>
+                        <li><i class="fas fa-check"></i> NOC Applications</li>
+                    </ul>
+                    <button class="btn btn-text">Register <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ambulance"></i>
+                    </div>
+                    <h3>Health Services</h3>
+                    <p>Access healthcare and medical services</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Ayushman Bharat</li>
+                        <li><i class="fas fa-check"></i> Hospital Bed Availability</li>
+                        <li><i class="fas fa-check"></i> Vaccination Status</li>
+                        <li><i class="fas fa-check"></i> Medical Records</li>
+                    </ul>
+                    <button class="btn btn-text">Access Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <p>Student services and scholarship applications</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Scholarship Portal</li>
+                        <li><i class="fas fa-check"></i> School Admission</li>
+                        <li><i class="fas fa-check"></i> Result Verification</li>
+                        <li><i class="fas fa-check"></i> Fee Payment</li>
+                    </ul>
+                    <button class="btn btn-text">View More <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Legal Services</h3>
+                    <p>Court cases and legal document services</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Case Status</li>
+                        <li><i class="fas fa-check"></i> e-Filing</li>
+                        <li><i class="fas fa-check"></i> Legal Aid</li>
+                        <li><i class="fas fa-check"></i> Document Verification</li>
+                    </ul>
+                    <button class="btn btn-text">Check Status <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section class="departments-section" id="departments">
+        <div class="container">
+            <div class="section-header">
+                <h2>Government Departments</h2>
+                <p>Connect with various state government departments</p>
+            </div>
+            
+            <div class="departments-grid">
+                <div class="department-card">
+                    <i class="fas fa-city"></i>
+                    <h3>Revenue Department</h3>
+                </div>
+                <div class="department-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Home Department</h3>
+                </div>
+                <div class="department-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Education Department</h3>
+                </div>
+                <div class="department-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Health Department</h3>
+                </div>
+                <div class="department-card">
+                    <i class="fas fa-road"></i>
+                    <h3>Transport Department</h3>
+                </div>
+                <div class="department-card">
+                    <i class="fas fa-tractor"></i>
+                    <h3>Agriculture Department</h3>
+                </div>
+                <div class="department-card">
+                    <i class="fas fa-building"></i>
+                    <h3>Urban Development</h3>
+                </div>
+                <div class="department-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Environment Department</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schemes Section -->
+    <section class="schemes-section" id="schemes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Government Schemes</h2>
+                <p>Explore welfare schemes for citizens</p>
+            </div>
+            
+            <div class="schemes-grid">
+                <div class="scheme-card">
+                    <div class="scheme-badge">Active</div>
+                    <h3>Kanya Sumangala Yojana</h3>
+                    <p>Financial assistance for girl child education and welfare</p>
+                    <div class="scheme-meta">
+                        <span><i class="fas fa-users"></i> 2.5L+ Beneficiaries</span>
+                        <span><i class="fas fa-rupee-sign"></i> ₹15,000</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Learn More</button>
+                </div>
+
+                <div class="scheme-card">
+                    <div class="scheme-badge">Active</div>
+                    <h3>Mukhyamantri Abhyudaya Yojana</h3>
+                    <p>Free coaching for competitive exams</p>
+                    <div class="scheme-meta">
+                        <span><i class="fas fa-users"></i> 1L+ Students</span>
+                        <span><i class="fas fa-graduation-cap"></i> Free</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Learn More</button>
+                </div>
+
+                <div class="scheme-card">
+                    <div class="scheme-badge">Active</div>
+                    <h3>UP Pension Scheme</h3>
+                    <p>Old age, widow, and disability pension</p>
+                    <div class="scheme-meta">
+                        <span><i class="fas fa-users"></i> 86L+ Beneficiaries</span>
+                        <span><i class="fas fa-rupee-sign"></i> ₹1,000/month</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Learn More</button>
+                </div>
+
+                <div class="scheme-card">
+                    <div class="scheme-badge">Active</div>
+                    <h3>Free Laptop Scheme</h3>
+                    <p>Free laptops for meritorious students</p>
+                    <div class="scheme-meta">
+                        <span><i class="fas fa-users"></i> 10L+ Students</span>
+                        <span><i class="fas fa-laptop"></i> Free Laptop</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="5000000">0</h3>
+                        <p>Registered Citizens</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="12000000">0</h3>
+                        <p>Services Delivered</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="75">0</h3>
+                        <p>Districts Covered</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="95">0</h3>
+                        <p>Satisfaction Rate (%)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>About UP e-Governance</h2>
+                    <p>The Uttar Pradesh e-Governance portal is a comprehensive digital platform designed to bring government services closer to citizens. Our mission is to ensure transparent, efficient, and accessible governance through technology.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> 24/7 Online Services</li>
+                        <li><i class="fas fa-check-circle"></i> Transparent Processes</li>
+                        <li><i class="fas fa-check-circle"></i> Reduced Processing Time</li>
+                        <li><i class="fas fa-check-circle"></i> Secure Transactions</li>
+                        <li><i class="fas fa-check-circle"></i> Multi-language Support</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="assets/digital-india.svg" alt="Digital India">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any queries or assistance</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Address</h3>
+                        <p>Secretariat Building, Lucknow<br>Uttar Pradesh - 226001</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Helpline</h3>
+                        <p>Toll Free: 1800-XXX-XXXX<br>Office: 0522-XXXXXXX</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>support@upegov.in<br>info@upegov.in</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Working Hours</h3>
+                        <p>Monday - Friday: 10 AM - 6 PM<br>Saturday: 10 AM - 2 PM</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send us a Message</h3>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Query Type</option>
+                                <option value="service">Service Related</option>
+                                <option value="technical">Technical Issue</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#departments">Departments</a></li>
+                        <li><a href="#schemes">Schemes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Important Links</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Citizen Services</h3>
+                    <ul>
+                        <li><a href="#">Track Application</a></li>
+                        <li><a href="#">File Complaint</a></li>
+                        <li><a href="#">Download Forms</a></li>
+                        <li><a href="#">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <div class="newsletter">
+                        <h4>Subscribe to Newsletter</h4>
+                        <form>
+                            <input type="email" placeholder="Your email">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Government of Uttar Pradesh. All rights reserved.</p>
+                <p>Best viewed in Chrome, Firefox, Safari, Edge (Latest versions)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeLoginModal()">&times;</button>
+            <h2>Citizen Login</h2>
+            <form class="login-form">
+                <div class="form-group">
+                    <label>Login Type</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="loginType" value="mobile" checked> Mobile Number</label>
+                        <label><input type="radio" name="loginType" value="email"> Email ID</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Enter Mobile/Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Enter Password" required>
+                </div>
+                <div class="form-actions">
+                    <label><input type="checkbox"> Remember Me</label>
+                    <a href="#" class="link">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Login</button>
+                <div class="divider">OR</div>
+                <button type="button" class="btn btn-outline btn-block">
+                    <i class="fas fa-user-plus"></i> New User? Register
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
